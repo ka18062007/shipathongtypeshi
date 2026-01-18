@@ -1,0 +1,413 @@
+{
+  "Malai-ए-Maatrabhoomi": {
+    "message_count": 1,
+    "personality_scores": {
+      "humor": 0,
+      "logic": 6,
+      "optimism": 3,
+      "rebelliousness": 0,
+      "emotional_expression": 1,
+      "confidence": 6,
+      "verbosity": 2,
+      "formality": 5
+    },
+    "justifications": {
+      "humor": "No humor is evident; the message is a neutral factual statement. Example from the message: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "logic": "The message presents a logical claim about privacy security (end-to-end encryption). Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "optimism": "The tone is neutral with no positive or hopeful language. Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "rebelliousness": "There is no challenge to norms or authority; the statement simply asserts a feature. Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "emotional_expression": "Emotionally minimal; lacks affective language. Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "confidence": "The phrasing asserts a definitive feature of the platform, indicating confidence. Example: \"Only people in this chat can read, listen to, or share them.\"",
+      "verbosity": "The message is concise with a single sentence; limited elaboration. Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\"",
+      "formality": "The diction is neutral and technical rather than slang or casual; moderately formal. Example: \"Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.\""
+    },
+    "sample_messages": [
+      "‎Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them."
+    ]
+  },
+  "Arnav Garg IITD": {
+    "message_count": 204,
+    "personality_scores": {
+      "humor": 6,
+      "logic": 6,
+      "optimism": 6,
+      "rebelliousness": 3,
+      "emotional_expression": 8,
+      "confidence": 6,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "Humor is present in a light, meme-driven tone, e.g., 'LMFAO' (Message 159) and celebratory lines like 'So excited lets gooo' (Message 53), along with playful reactions like 'Damn pranava wins' (Message 16).",
+      "logic": "Shows analytic engagement with coursework and problem-solving; cites logic of algorithms and process. Examples: 'The point of the course is the logic of the algorithms' (Message 137), 'It's simple if you've done it before' (Message 26), and 'Manual se koi bhi value won't match' (Message 28).",
+      "optimism": "Contains both upbeat and buoyant moments ('Life is good' - Message 168; 'So excited lets gooo' - Message 53) and celebratory remarks like 'Damn pranava wins' (Message 16), suggesting an overall moderate optimism.",
+      "rebelliousness": "Relatively low overall, but with occasional defiance toward norms or authority: 'You're just fear mongering' (Message 32) and 'Nahi puchenge wo sab' (Message 97), plus 'I'm not doing at all' (Message 31) indicating some resistance to expected actions.",
+      "emotional_expression": "Highly expressive, shifting between excitement, frustration, and caution: examples include 'So excited lets gooo' (Message 53), 'Bro fuck this' (Message 85), 'I'm not doing at all' (Message 31), and 'Life is good' (Message 168).",
+      "confidence": "Displays a mix of confidence and hesitation: assertive actions like 'I'm gonna fill tomorrow' (Message 47) and 'I can do it here' (Message 13) show initiative, while 'I'm not doing at all' (Message 31) reveals doubt or resistance.",
+      "verbosity": "Extremely verbose and chatty, with long, multifaceted messages and ongoing planning (e.g., extended planning in Message 93 and 'I'm attaching ss' in Message 38), indicating a high level of verbal engagement.",
+      "formality": "Very informal, with heavy code-switching between Hindi and English and slang: examples include 'Kitni malai banaoge' (Message 1), 'Kya chahiye tujhe' (Message 84), 'Bhai prof ne khud bola hai' (Message 121), and 'Bro fuck this' (Message 85)."
+    },
+    "sample_messages": [
+      "Kitni malai banaoge",
+      "Who are the dilutants",
+      "In the other one",
+      "Why is aadya",
+      "In malai"
+    ]
+  },
+  "Amogh": {
+    "message_count": 499,
+    "personality_scores": {
+      "humor": 7,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 4,
+      "emotional_expression": 8,
+      "confidence": 7,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "Amogh frequently uses playful, meme-driven banter and provocative lines. For example, he posts lines like 'I LOVE GAY MEN' (Message 17) and bursts of laughter such as 'LMAOOOO' (Message 113), along with blunt jokes like '@⁨Shaurya Priyam IITD⁩ @⁨Jitya Bansal IITD⁩ fuck you' (Message 11) and 'Watch this mf show up' (Message 84). These elements indicate a humorous, punchy communication style that relies on shock value and in-group banter.",
+      "logic": "Amogh engages with domain-specific reasoning in chemistry/math discussions and occasionally articulates problem structure. Examples include 'Only differentiability is coming' (Message 25), 'It's not an eigenfunction of the operator maybe that's why it's zero' (Message 132), 'Variation theorem is coming or what' (Message 140), and clarifications like 'I meant cml' (Message 141). This shows a capacity for logical sequencing and technical discussion, even when the chat is informal.",
+      "optimism": "There are positive, generous moments balanced with pragmatism. Examples include 'Ice cream is on me next time' (Message 47) and 'I'm feeling generous i paid extra' (Message 48), as well as a light, upbeat note 'I'm so jolly bruh' (Message 117). However, other messages express fatigue or concern about workload, yielding a middle-of-the-road overall optimism.",
+      "rebelliousness": "There is a streak of blunt, non-conformist language that can read as challenging norms or authority, though not in a heavy-handed way. Examples include 'fuck you' directed at someone (Message 11) and 'Bitch I'm balochi' (Message 111) as well as 'Fuck ur mother' (Message 164) and 'Fuck ur father' (Message 165). These lines indicate a confrontational, provocative style that pushes against conventional politeness.",
+      "emotional_expression": "Emotional content runs strong and explicit. He expresses generosity ('Ice cream is on me next time'), stress and burnout ('I've been running myself into the ground' — Message 184), burnout about study load, and occasional vulnerability ('I'm not spending' and 'I might genuinely be late for this too'). The combination of affection, frustration, and self-disclosure points to high emotional expressiveness.",
+      "confidence": "There are signs of self-assuredness and initiative. He makes definite statements like 'He's the culprit' (Message 6) and 'Bro cmp is pmo' (Message 23), actively participates in solving problems, and asserts capabilities (e.g., long problem-solving threads about differentiability, Taylor series, and pKa/calculation discussions). Messages like 'I got like 6/8 parts done but it took 3 hours' (Message 222) illustrate a confident, results-oriented stance.",
+      "verbosity": "AMogh is highly talkative in the chat, often delivering long streams of messages about coursework and plans. Evidence includes extended problem-discussion passages: 'One variable differentiability and multiple variable ‎‎sticker omitted' (Message 26) followed by 'And it ends with maxima and minima.' (Message 30), plus lines like 'Taylor was coming anyway' (Message 32) and 'It's not gonna be the exact same experiment either' (Message 69). This pattern demonstrates a very high level of verbosity and a habit of elaborating.",
+      "formality": "The style is extremely informal, peppered with slang, abbreviations, emojis/stickers, and explicit language. Phrases like 'Bro cmp is pmo' (Message 23), 'fuck you' (Message 11), 'Bitch I'm balochi' (Message 111), and 'Kya mug karega' (Message 65) illustrate a casual, in-group chat register with minimal concern for formal speech."
+    },
+    "sample_messages": [
+      "Where are the OJs",
+      "Are they not part of the OGs",
+      "‎This message was deleted.",
+      "‎This message was deleted.",
+      "Diya why ru mad at me"
+    ]
+  },
+  "Pranava IITD": {
+    "message_count": 292,
+    "personality_scores": {
+      "humor": 8,
+      "logic": 6,
+      "optimism": 4,
+      "rebelliousness": 5,
+      "emotional_expression": 9,
+      "confidence": 8,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user frequently incorporates humor and memes into the chat, indicating a light-hearted tone even in stressful moments. Examples include 'LMFAOO' and 'I destroyed your ass', as well as hyperbolic lines like 'WE’RE SO FUCKED' which suggest a playful, joking attitude in group dynamics.",
+      "logic": "There are moments of rational problem-solving and coursework-specific reasoning, such as 'Here is spectrophotometric determination referring to experiment 7 or 9?' and 'f(x,y) = 1-x-y ?', as well as remarks about lab procedures that show trying to understand steps (e.g., 'In the procedure, they have given us perform the titration, but they haven’t told us what we should put in the conical flasks. They haven’t told us what are the concentrations vo sab ratna padega').",
+      "optimism": "The tone swings between frustration and occasional positivity. Positive notes include 'Omg lifesaver' and 'HAPPY NEW YEAAAR', but there is frequent pessimism such as 'everything is chaotic' and 'WE’RE SO FUCKED', indicating a generally low-to-mid optimism with bursts of relief or celebration.",
+      "rebelliousness": "There are hints of challenging authority or norms, such as questioning changes and procedures: 'Groups badle kya?' and 'Why change them', along with statements like 'iit delhi increasing complication for entirely no reason', suggesting a tendency to push back against rules or changes.",
+      "emotional_expression": "Very high emotional expressiveness is evident, with explicit language and strong feelings: 'What a time waste', 'I fucking hate that course', 'I got fucked', and 'it is so deathly fucking cold'. This indicates a candid, emotionally rich communication style.",
+      "confidence": "The user speaks with strong self-assurance, including boasts and assertive claims like 'I destroyed your ass', 'I am faster than you', and 'You wont even be able to text using that phone if not for me', signaling high self-confidence.",
+      "verbosity": "Extremely verbose and chatty, often elaborating plans and lab details in multiple messages (e.g., 'Im pulling an all nighter and rattaing everything rn', 'Sabko front row par baithkar hasna hai collectively', 'Bro after coming to 0 hangouts and just replying on WhatsApp:').",
+      "formality": "Very informal, mixing Hinglish and slang with casual expressions. Examples include 'please dont dilute this group with random people', 'Ham OGS hai', 'tu aata hai', 'Oh come on', and 'Koi gaya aaj ka 8 am CML me?'"
+    },
+    "sample_messages": [
+      "please dont dilute this group with random people",
+      "Matlab meetup aate nahi hai",
+      "Ham OGS hai",
+      "Fri evening plan vaale",
+      "tu aata hai"
+    ]
+  },
+  "Diya IITD": {
+    "message_count": 429,
+    "personality_scores": {
+      "humor": 9,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 7,
+      "emotional_expression": 9,
+      "confidence": 7,
+      "verbosity": 8,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user frequently uses humor and sarcasm, e.g., 'Bro looking like bob ross' (Message 4), 'The lion doesnt concern himself with concordant values' (Message 77), and 'Im pretty sure everyone voted that as a joke' (Message 14).",
+      "logic": "The user shows attempts at logical analysis, e.g., 'Would the conductivity of 0.01 M KCl in tap water be greater, lesser or equal to that of 0.01 M KCl in distilled water? Why?' (Message 32), 'So if we look at it individually, other ions will interfere with the conductivity of kcl right?' (Message 34), 'Is it asking for conductivity of the solution?' (Message 36), and 'Not a tut, i found some questions' (Message 40).",
+      "optimism": "Exhibits fluctuating optimism, with bleak moments like 'Its over for me, im jumping off a cliff' (Message 111) and bursts of enthusiasm like 'LESS FUCKING GO' (Message 214).",
+      "rebelliousness": "Shows defiance toward rules or norms, e.g., 'Mass bunk jesa kuch nahi hone vala' (Message 93) and 'Fuck ur the admin' (Message 250), indicating willingness to challenge authority or expectations.",
+      "emotional_expression": "Highly expressive with strong emotions, including drama and flirting contexts: 'SHES FLIRTING ON TEXT' (Message 148) and 'shes like “UR DP IS SO CUTE AWWWWWW”' (Message 149), as well as dramatic lines like 'Its over for me, im jumping off a cliff' (Message 111).",
+      "confidence": "Shows confidence in taking actions and making decisions, e.g., 'so ill send payment details for me and amogh' (Message 120), 'Bruh im gonna give u guys a template, and u can figure it out ur self' (Message 131), and 'Less fucking go' (Message 136).",
+      "verbosity": "Very talkative with a broad range of topics and multi-line exchanges; e.g., Message 9 lists many documents, and Messages 146-149 show extended conversational remarks: 'Bro talked her ears off ngl', 'Me and trisha were looking at each other the wholeee time ngl', 'SHES FLIRTING ON TEXT'.",
+      "formality": "Primarily informal with slang and profanity (e.g., 'What the fuck amogh' in Message 1), though there are occasional formal items like 'Dear Students, You'll have your class at 3 PM , at the usual venue Absentees may fill this form , and ONLY valid medical reasons will be considered' (Message 125)."
+    },
+    "sample_messages": [
+      "What the fuck amogh",
+      "And then bhanu and aadya are looking at me for pranavas fuckery",
+      "No you were going crazy laughing, thats why i asked wtf amogh",
+      "Bro looking like bob ross",
+      "Grp 11 people, they arent allowing someone else to take ur lab report."
+    ]
+  },
+  "Shaurya Priyam IITD": {
+    "message_count": 130,
+    "personality_scores": {
+      "humor": 6,
+      "logic": 7,
+      "optimism": 5,
+      "rebelliousness": 5,
+      "emotional_expression": 7,
+      "confidence": 6,
+      "verbosity": 7,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "Examples: 'I ain't failing life skilllsss lessfgoooooo' and 'I only goon for kohli' and 'Tf is this' show humor, sarcasm, and playful banter in the chat.",
+      "logic": "The user demonstrates structured thinking in lab questions: 'Sum of weak acid + strong acid vs strong base', and explicit stepwise plans like '1-calibrate 2- take readings 3- graph' and 'Like find naoh conc nd stuff' and 'There’s a pretitration to every titration btw'.",
+      "optimism": "Occasional positive signals like 'happy new year', '2027 is gunna be my yEaR', and 'Bro it's good rlly'.",
+      "rebelliousness": "Examples of bending norms or challenging status quo include 'Change it to bhai ek doubt hai' and boundary pushing 'rape jokes btw', indicating willingness to push norms.",
+      "emotional_expression": "Emotional content is visible: affectionate 'u r my pyp lab partner🥰', mood-emojis '🥀🥀', and expressions of conflict like 'It's over for u' reveal a broad emotional range.",
+      "confidence": "Self-assured lines include 'I'll take it honestly given the fact I have no filter in public places🥀🥀' and 'I ain't failing life skilllsss lessfgoooooo', showing comfort with candor and own beliefs.",
+      "verbosity": "Communication spans multiple topics with enumerations and references (e.g., 'Sum of weak acid...', '1-calibrate 2- take readings 3- graph', 'From saiyaara voicenotes to procedure analysis he came a long way'), indicating talkativeness.",
+      "formality": "Speech is highly informal and multilingual with 'bhai', 'bro', Hinglish and informal tags ('grp icon', 'Matlab sticker omitted'), e.g., 'Change it to bhai ek doubt hai' and 'Theek hai bhai mat reply kar mere dms'."
+    },
+    "sample_messages": [
+      "Why my face again",
+      "Matlab ‎[21/10/25, 12:40:35 PM] Aarohan Dutta IITD: ‎sticker omitted ‎[21/10/25, 12:40:58 PM] Shaurya Priyam IITD: ‎sticker omitted",
+      "CR ‎[21/10/25, 12:42:44 PM] Pranava IITD: ‎image omitted ‎[21/10/25, 12:43:04 PM] Arnav Garg IITD: ‎sticker omitted ‎[21/10/25, 12:43:45 PM] Shaurya Priyam IITD: ‎sticker omitted",
+      "I'm alr here",
+      "tf is this"
+    ]
+  },
+  "Jitya Bansal IITD": {
+    "message_count": 9,
+    "personality_scores": {
+      "humor": 3,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 1,
+      "emotional_expression": 4,
+      "confidence": 6,
+      "verbosity": 6,
+      "formality": 1
+    },
+    "justifications": {
+      "humor": "The user shows only light humor; the main playful cue is 'HAPPY NEW YRRR' which reads as a cheerful, informal greeting. Example: \"HAPPY NEW YRRR\".",
+      "logic": "The user demonstrates planning and problem-solving tendencies: scheduling remarks like 'Guyss I'm also performing tom at 6 in lh121 Do comee' and a note about setup 'So um i forgot to set up vpn' while also referencing consideration 'See I didn't wanna hinder ur depc'.",
+      "optimism": "Occasional upbeat markers, e.g., 'HAPPY NEW YRRR' indicate a positive tone alongside involvement in performances ('im performing at dogra in 10 mins').",
+      "rebelliousness": "There are no evident acts of defiance or resistance to authority; the tone is cooperative and informal. Example: 'See I didn't wanna hinder ur depc' shows consideration rather than challenge.",
+      "emotional_expression": "Uses emojis and stickers to convey emotion: '🫶 ‎‎image omitted' and '🫡 ‎‎sticker omitted', plus a positive greeting 'HAPPY NEW YRRR' and '🫶'.",
+      "confidence": "Mentions performances ('Guyss im performing at dogra in 10 mins Aajanaa' and 'Guyss I'm also performing tom at 6 in lh121 Do comee'), indicating self-assurance about upcoming activities.",
+      "verbosity": "Active chat presence with multiple short messages and repeated media notes ('Guyss photos idhar bhejo ‎‎video omitted ...'), showing higher talkativeness.",
+      "formality": "Very informal, with slang and bilingual mixing ('Guyss', 'Do comee', 'So um i forgot to set up vpn', 'Aajanaa'), indicating low formality."
+    },
+    "sample_messages": [
+      "Guyss I'm also performing tom at 6 in lh121 Do comee ‎<This message was edited>",
+      "Guyss photos idhar bhejo [15/11/25, 2:39:42 AM] Diya IITD: ‎[15/11/25, 2:39:42 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:39:43 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:39:43 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:44 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:44 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:46 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:47 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:47 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:48 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:49 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:50 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:50 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:52 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:39:53 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:54 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:39:55 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:56 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:57 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:39:57 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:39:59 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:00 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:01 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:02 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:02 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:03 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:04 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:04 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:05 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:06 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:06 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:07 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:07 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:08 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:08 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:09 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:40:09 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:04 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:04 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:04 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:05 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:05 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:06 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:06 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:06 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:07 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:07 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:08 AM] Diya IITD: ‎image omitted ‎[15/11/25, 2:46:08 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:09 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:10 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:10 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:11 AM] Diya IITD: ‎video omitted ‎[15/11/25, 2:46:13 AM] Diya IITD: ‎video omitted ‎[15/11/25, 1:28:58 PM] Trisha Biswal IITD: ‎video omitted",
+      "🫶 ‎[15/11/25, 9:36:42 PM] Shaurya Priyam IITD: ‎image omitted",
+      "See I didn't wanna hinder ur depc",
+      "So um i forgot to set up vpn"
+    ]
+  },
+  "Duke Jain IITD": {
+    "message_count": 1,
+    "personality_scores": {
+      "humor": 0,
+      "logic": 4,
+      "optimism": 2,
+      "rebelliousness": 1,
+      "emotional_expression": 1,
+      "confidence": 2,
+      "verbosity": 1,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The message \"Ye kya hai\" contains no humor or sarcasm; it is a straightforward inquiry, with no playful wording.",
+      "logic": "The user asks a simple question rather than presenting a hypothesis or argument; the message \"Ye kya hai\" indicates a basic, surface-level inquiry rather than detailed analysis, suggesting moderate logic.",
+      "optimism": "The tone is neutral and asks for information rather than expressing positive framing; the message \"Ye kya hai\" signals curiosity without optimism or pessimism.",
+      "rebelliousness": "There is no challenge to authority or norms; the request is a standard clarification. The message \"Ye kya hai\" is a conventional question.",
+      "emotional_expression": "There is little to no emotional content beyond curiosity; the message \"Ye kya hai\" is emotionally neutral.",
+      "confidence": "The lack of assertive statements suggests modest confidence; the user is seeking information rather than declaring a stance, as in the message \"Ye kya hai\".",
+      "verbosity": "The message is extremely short (three words); the user communicates with minimal words, as shown by \"Ye kya hai\".",
+      "formality": "The tone is informal and casual, using Hinglish; the message \"Ye kya hai\" lacks formal salutations or structure."
+    },
+    "sample_messages": [
+      "Ye kya hai"
+    ]
+  },
+  "Aarohan Dutta IITD": {
+    "message_count": 181,
+    "personality_scores": {
+      "humor": 8,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 5,
+      "emotional_expression": 6,
+      "confidence": 7,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user frequently deploys humor, sarcasm, memes, and edgy language to keep conversations light or provocative. Examples include 'That's hot af' (Message 10), 'No fucking way' (Message 44), 'The cow has spoken' (Message 72), and 'Merry christmas niggas' (Message 118), as well as sarcastic quips like 'Wtf is that supposed to mean?' (Message 42).",
+      "logic": "Occasionally demonstrates structured thinking about studies and logistics, citing sources and reasoning steps: 'Syntax is but code implementation won't be any different' (Message 58), 'These are last year's slides' (Message 60), and 'I've assumed the worst case scenario for everything' (Message 40). There are also practical notes like 'I can do it for you' (Message 64).",
+      "optimism": "Shows intermittent optimism tied to preparation or progress, e.g., 'I'm glad meri tyaari puri hai then' (Message 12), 'Happy new year guyssss!' (Message 168), and 'I'll finish things up asap' (Message 181), but also hedges with caution about outcomes.",
+      "rebelliousness": "Exhibits willingness to challenge norms or provoke reactions, using provocative phrases and challenging lines: 'Let Allah do His thing' (Message 47), 'burn the cr' (Message 51), 'how whitewashed are you?' (Message 142), and 'Nigga wot?' (Message 70).",
+      "emotional_expression": "Emotionally expressive across topics, with moments of frustration, affection, and sarcasm: 'Wtf is that supposed to mean?' (Message 42), 'I'm sorry we've been in a right wing state for far too long' (Message 140), and 'I love you guys' (Message 177), plus candid stress about grades and group dynamics.",
+      "confidence": "Displays self-assurance in capabilities and predictions: 'I'm on 70' (Message 36), 'You'll get a dassi nigga' (Message 82), 'I can do it for you' (Message 64), and selective certainty about grades or outcomes, albeit with occasional hedges like 'I may be wrong' (Message 38).",
+      "verbosity": "Extremely chatty and prolific in the chat, with long streams of messages and frequent updates (e.g., Message 2 group instruction, Message 97 about groups, Message 181 about finishing up). This indicates high verbal output and a habit of multi-message engagement.",
+      "formality": "Predominantly informal and colloquial, blending Hindi and English, frequent slang, and profanity (e.g., 'What the fuck @ Shaurya Priyam IITD', 'Nigga wot?', 'bhai'), with little regard for formal register."
+    },
+    "sample_messages": [
+      "What the fuck @⁨Shaurya Priyam IITD⁩",
+      "Group 4 wale dekh lo ache se, unke lab instructors common quiz ke liye questions banaenge",
+      "Sure sure ‎<This message was edited> ‎[23/10/25, 8:05:43 PM] Shaurya Priyam IITD: ‎sticker omitted",
+      "Group 4 ‎[24/10/25, 11:41:33 AM] Sanjana Dagar IITD: ‎image omitted",
+      "CMP ke beech mai yeh sab kya dikh raha"
+    ]
+  },
+  "Trisha Biswal IITD": {
+    "message_count": 71,
+    "personality_scores": {
+      "humor": 3,
+      "logic": 7,
+      "optimism": 4,
+      "rebelliousness": 7,
+      "emotional_expression": 7,
+      "confidence": 7,
+      "verbosity": 6,
+      "formality": 3
+    },
+    "justifications": {
+      "humor": "\"Haww you're saying you don't like dbeb groups!\" and \"what are you on bruv. Why do you think we attended a makeup life skills today?\" show occasional sarcastic or teasing tone, while other lines like \"hear ye hear ye\" lean playful but not deeply humorous.",
+      "logic": "\"if yes, then how do you get the idea ki overall motion kaise raha hoga?\" and \"but lab 10 mein we were moving that wheel thingy as the box got translated\" followed by \"yea so we have to constraint it in such a way that motion ho na?\" and \"calc aise na : grade*credit/summation of full credits?\" demonstrate problem-structuring and domain reasoning typical of engineering tasks.",
+      "optimism": "\"amogh is really optimistic given...\" and the upbeat \"Happy 2026 gnggg\" indicate moments of positive expectation, though these are sprinkled among more stressed messages, yielding a mixed optimism level.",
+      "rebelliousness": "\"stfu you're from odisha. you have been governed by the left for the longest prd of time\" and \"Fuck life skills\" and \"shutup meet me in the arena next sem\" display provocative, nonconformist態 and challenging norms or authority in a direct way.",
+      "emotional_expression": "\"i got fucked in cml\" and \"Fuck life skills\" express strong negative emotion, while lines like \"Pranav are you having an episode\" and \"Are you okayy\" show concern and emotional responsiveness to others.",
+      "confidence": "\"Accept the collaboration @ Diya IITD @ Jitya Bansal IITD\" and \"We NEED her course\" and \"Contact that ma'am bhaii\" illustrate assertiveness and directive communication, signaling self-assurance in pursuing outcomes.",
+      "verbosity": "Many messages are concise, but there are longer problem-discussion lines such as \"we marketed our shit as pm 2.5 while it didn't even have that sensor\" and the lab-motion questions, indicating a tendency to mix brief bursts with occasional longer, content-rich messages.",
+      "formality": "\"bruv\", \"bhaii\", \"gng\", \"yo\" and other Hinglish/informal lexical choices (e.g., \"Oye late aao\") mark a highly informal register, with frequent colloquialisms and slang rather than formal language."
+    },
+    "sample_messages": [
+      "‎This message was deleted.",
+      "‎This message was deleted.",
+      "Love the crashout ‎[28/10/25, 12:07:02 AM] Trisha Biswal IITD: ‎sticker omitted ‎[28/10/25, 12:07:12 AM] Pranava IITD: ‎audio omitted",
+      "is everyone really bunking cml tut today?",
+      "there's always a guy‍"
+    ]
+  },
+  "~keshav": {
+    "message_count": 73,
+    "personality_scores": {
+      "humor": 3,
+      "logic": 6,
+      "optimism": 4,
+      "rebelliousness": 2,
+      "emotional_expression": 6,
+      "confidence": 6,
+      "verbosity": 7,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user uses casual slang and light, playful phrasing in several messages. For example, they pepper inquiries with informal tone and occasional humor: \"Are u guys doing the animation, colouring and all that bakwaas?\" which signals a playful, less formal attitude, and they sometimes go with a friendly vibe like the shorthand \"brooo\" in related chats.",
+      "logic": "Demonstrates clear, goal-oriented thinking in notes and questions: they ask for concrete information and plan things out, e.g., \"Does anybody know the exact format and time allotments for tomorrow’s exam?\" (message 45), and describe assembly principles with a logical statement: \"Basically it should be assembled in such a way that it’s all connected\" (message 42). They also question mathematical details: \"Why is there a (-1)^m term\" (message 15).",
+      "optimism": "Occasional positive or open-minded signals amid a busy chat: for instance, \"Happy new year guyss\" (message 59) shows warmth, and \"Let’s go somewhere different this timee\" (message 71) indicates willingness to try new things, though the overall chat contains stress-inducing topics like exams and cancellations.",
+      "rebelliousness": "Minimal challenge to authority; when boundaries are needed, they assert them politely, e.g., \"Don’t entertain this obscenity here\" (message 13), which indicates boundary-setting rather than rebellious behavior. The tone generally respects group norms and authority while keeping a casual vibe.",
+      "emotional_expression": "Moderate-to-high emotional expressiveness for a student chat: references to stress and impact are clear, e.g., \"news dekh ke meri fatt gayi\" (message 27) conveys frustration, and messages like \"i’m busy today\" (message 22) show personal constraints. There are also lighter expressions like \"Happy new year\" which balance tone.",
+      "confidence": "Shows self-assurance through action and knowledge: e.g., \"i literally went there day before yesterday\" (message 26) demonstrates recent experience, and asking for precise exam formats (message 45) shows confidence in seeking information and not assuming.\n",
+      "verbosity": "High conversational volume with many short, rapid messages; the user participates in an ongoing multi-thread chat with frequent questions and updates, e.g., multiple one-liners like \"Who’s going for cml tomorrow?\" (message 4) and \"30 min? Wtf?\" (message 31), contributing to a high overall verbosity.",
+      "formality": "Predominantly informal and bilingual Hinglish: messages mix English with Hindi phrases and casual terms (e.g., \"bakwaas\", \"brooo\", \"admin ji pleaseee\", \"Do the needful\"); this reflects low formality and a relaxed group-chat style."
+    },
+    "sample_messages": [
+      "‎You deleted this message.",
+      "We’ll get a mail by eod today",
+      "Said our prof ‎[24/10/25, 6:16:52 PM] Diya IITD: ‎image omitted",
+      "Who’s going for cml tomorrow?",
+      "Today* ‎[25/10/25, 12:18:51 AM] Diya IITD: ‎image omitted ‎[25/10/25, 12:56:48 AM] Pranava IITD: ‎image omitted"
+    ]
+  },
+  "Ojasvi IITD": {
+    "message_count": 14,
+    "personality_scores": {
+      "humor": 6,
+      "logic": 3,
+      "optimism": 5,
+      "rebelliousness": 4,
+      "emotional_expression": 6,
+      "confidence": 5,
+      "verbosity": 5,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user frequently uses casual, playful language and sarcasm in lines like 'Kukrizza bhai is to blame' and 'Now you’ll have to find a new proxy man', which show a tendency to tease others and engage in witty blame. The tone is light but sharp rather than strictly serious.",
+      "logic": "There is little evidence of structured reasoning or argumentation. Most messages express sentiment or social banter rather than logical analysis; e.g., 'We have our COL in 416' states a fact but not an argument, and other lines are emotional or conversational.",
+      "optimism": "There are positive greetings like 'Happy new year gang', but also frustration ('yeh zaalim duniya meri khushi se jatli hai 🥲'). The overall tone fluctuates, indicating mid-range optimism.",
+      "rebelliousness": "Some challenging phrases like 'Haramzaade kuch bhi?' and assertive lines such as 'Now you’ll have to find a new proxy man' show willingness to push boundaries or challenge others, though not a broad anti-authority stance.",
+      "emotional_expression": "The messages reveal emotion, including frustration and sadness, e.g., 'yeh zaalim duniya meri khushi se jatli hai 🥲', plus an introspective 'I was meditating' which conveys internal state, and occasional sarcasm around others' responses.",
+      "confidence": "There are moments of assertiveness ('Now you’ll have to find a new proxy man') and direct phrasing ('saale pura type nahi hua jaata ?'), suggesting a reasonable level of self-assuredness in conversations, though not flamboyantly self-promoting.",
+      "verbosity": "Most messages are concise, with short statements or questions ('Happy new year gang', 'Tera kya hua ladle?'), indicating moderate verbosity rather than long-winded discourse.",
+      "formality": "The speech is highly informal, peppered with slang, Hindi/Urdu terms and address forms like 'bhai', 'saale', and casual punctuations; this shows a very informal register."
+    },
+    "sample_messages": [
+      "‎This message was deleted. ‎[24/10/25, 11:46:08 AM] Shaurya Priyam IITD: ‎sticker omitted",
+      "Kukrizza bhai is to blame ‎[24/10/25, 11:47:17 AM] Ojasvi IITD: ‎sticker omitted ‎[24/10/25, 12:01:50 PM] Shaurya Priyam IITD: ‎sticker omitted",
+      "‎This message was deleted. ‎[24/10/25, 4:08:53 PM] Shaurya Priyam IITD: ‎sticker omitted",
+      "I saw it cookierizza ‎<This message was edited>",
+      "‎This message was deleted."
+    ]
+  },
+  "Sanjana Dagar IITD": {
+    "message_count": 26,
+    "personality_scores": {
+      "humor": 6,
+      "logic": 7,
+      "optimism": 5,
+      "rebelliousness": 3,
+      "emotional_expression": 6,
+      "confidence": 6,
+      "verbosity": 7,
+      "formality": 3
+    },
+    "justifications": {
+      "humor": "The user occasionally inserts light, playful lines such as 'Sabka ghee khtm hogya kyaa' and 'Yess but if u won't be scared of me', which reflect a sense of humor in casual exchanges.",
+      "logic": "There are multiple planning and clarity-seeking prompts that show logical thinking and task-coordination, e.g. 'Is that in syllabus?', 'Is improper integral in the syllabus?', 'So Where r we meeting then ?', and 'Guyss please put all sem 1 stuff u have on ur phones in drive'.",
+      "optimism": "Positive signals appear intermittently, e.g. 'Haa chill hai' and 'Happy new year', signaling a tempered optimism, though tension and questions like 'Aaj malai meet kyu nahi hua ?' show some concern or worry as well.",
+      "rebelliousness": "Not strongly rebellious; there is a hint of pushback when challenging peers or instructions, as in 'upr se tum log sab yaad karne ka idea kyu de rahe ho', indicating mild resistance to directives.",
+      "emotional_expression": "Direct emotional cues are present, such as 'ek toh phle itni tension ho rhi hai', indicating openness about feelings, along with polite phrasing like 'Very humble request'.",
+      "confidence": "Moments of assertiveness are evident in lines like 'In for 11' and 'where ru guyyss? Attendance ho rahi hai', conveying self-assuredness in engaging with others and taking the lead on logistics.",
+      "verbosity": "The speaker communicates a lot through multiple short messages—'So Where r we meeting then ?', 'Guyss please put all sem 1 stuff u have on ur phones in drive'—suggesting a talkative and proactive style.",
+      "formality": "Speech is predominantly informal, with terms like 'Guyss', 'Broo', 'plzzz', and 'u'/'r' usage; examples include 'Guyss please put all sem 1 stuff u have on ur phones in drive' and 'Broo in for CCD , itna dur tak chal ke not possible'."
+    },
+    "sample_messages": [
+      "‎This message was deleted.",
+      "Vaise ye lab reports aur quizzes kab submit karne hai cmp ke?",
+      "ek toh phle itni tension ho rhi hai",
+      "upr se tum log sab yaad karne ka idea kyu de rahe ho",
+      "Is that in syllabus?"
+    ]
+  },
+  "Ojaswi Gupta  IITD": {
+    "message_count": 4,
+    "personality_scores": {
+      "humor": 3,
+      "logic": 4,
+      "optimism": 7,
+      "rebelliousness": 1,
+      "emotional_expression": 6,
+      "confidence": 6,
+      "verbosity": 3,
+      "formality": 2
+    },
+    "justifications": {
+      "humor": "The user employs light, playful expressions like 'yayy' and spelling variations such as 'coursesss', which add a casual, humorous flavor without relying on overt jokes.",
+      "logic": "The messages present straightforward factual statements about shared professors and courses, e.g., 'We have the exact same prof for all coursesss yayy' and 'I also got the same course', showing minimal deductive reasoning.",
+      "optimism": "There is clear positive anticipation about alignment in courses, as seen in 'We have the exact same prof for all coursesss yayy' and 'I also got the same course'.",
+      "rebelliousness": "No evidence of challenging authority or norms; the tone is cooperative and aligns with expectations (e.g., 'Who’s urs Atleast im hoping we have the same prof' suggests conformity rather than disruption).",
+      "emotional_expression": "Emotional cues like 'yayy' for excitement and 'Yaar its too coldd' expressing discomfort show moderate emotional expressiveness.",
+      "confidence": "The assertion 'We have the exact same prof for all coursesss yayy' demonstrates self-assuredness, reinforced by 'I also got the same course'.",
+      "verbosity": "Messages are concise; mostly single-sentence statements such as 'We have the exact same prof for all coursesss yayy' and 'I also got the same course', indicating low verbosity.",
+      "formality": "High informality evidenced by slang and mixed language: 'Yaar', 'coursesss', and inconsistent capitalization."
+    },
+    "sample_messages": [
+      "Who’s urs Atleast im hoping we have the same prof",
+      "We have the exact same prof for all coursesss yayy",
+      "I also got the same course",
+      "Yaar its too coldd"
+    ]
+  }
+}

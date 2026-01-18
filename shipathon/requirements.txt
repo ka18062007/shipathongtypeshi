@@ -1,0 +1,20 @@
+python-dotenv>=1.0.0
+pdfplumber>=0.10.0
+requests>=2.31.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+seaborn>=0.12.0
+beautifulsoup4>=4.12.0
+requests-cache>=1.1.0
+lxml>=4.9.0
+fake-useragent>=1.4.0
+spacy>=3.7.0
+playwright>=1.40.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+python-multipart>=0.0.9
+# NLP Libraries (as per problem statement)
+nltk>=3.8.0
+pandas>=2.0.0
